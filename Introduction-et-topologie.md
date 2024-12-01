@@ -8,7 +8,7 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 
 * Clouds : Ils représentent des réseaux externes ou Internet, facilitant l'établissement d'un tunnel VPN IPSec sécurisé entre l'intranet et l'extranet.
 
-* Serveurs : Dans l'intranet, un serveur héberge des services essentiels tels que le Contrôleur de Domaine (DC), DNS et DHCP. Dans l'extranet, un autre serveur fournit des services via un Serveur Web et un Serveur de Fichiers. Ces serveurs jouent un rôle central pour assurer la disponibilité des services réseau dans les deux environnements.
+* Serveurs : Dans l'intranet, un serveur héberge des services essentiels tels que l' active directory, DNS et DHCP. Dans l'extranet, un autre serveur fournit des services via un Serveur Web et un Serveur de Fichiers. Ces serveurs jouent un rôle central pour assurer la disponibilité des services réseau dans les deux environnements.
 
 * Switches : Deux switches sont déployés derrière le pare-feu de l'intranet. Le premier switch est utilisé pour le routage inter-VLAN et le routage réseau, tandis que le second gère la connectivité entre différents VLANs.
 
