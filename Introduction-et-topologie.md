@@ -1,5 +1,15 @@
 
 ### Introduction
-Dans cette documentation, nous allons d"crire en détail la topologie réseau et la configuration que nous avons mises en place pour notre infrastructure  dans GNS3. Nous avons intégré des pare-feux pfSense en tant que dispositifs de sécurité périmétriques, avec un tunnel VPN IPSec pour connecter les deux sites (intranet et extranet). La topologie est organisée en plusieurs segments, notamment le LAN, la DMZ et des VLAN, avec différents serveurs que nous avons configurés pour fournir des services essentiels tels que le Contrôleur de Domaine, DNS, DHCP, Serveur de fichiers et Serveur Web. Cette configuration assure une connectivité sécurisée et un routage efficace entre les deux sites.
+Dans cette documentation, nous allons décrire en détail la topologie réseau et la configuration que nous avons mises en place pour notre infrastructure  dans GNS3. Nous avons intégré des pare-feux pfSense en tant que dispositifs de sécurité périmétriques, avec un tunnel VPN IPSec pour connecter les deux sites (intranet et extranet). La topologie est organisée en plusieurs segments, notamment le LAN, la DMZ et des VLAN, avec différents serveurs que nous avons configurés pour fournir des services essentiels tels que le Contrôleur de Domaine, DNS, DHCP, Serveur de fichiers et Serveur Web. Cette configuration assure une connectivité sécurisée et un routage efficace entre les deux sites.
 
 ### topologie 
+
+* Pare-feux pfSense : Deux pare-feux pfSense sont déployés, jouant le rôle de dispositifs de sécurité périmétriques. Ils sont connectés à l'intranet et à l'extranet (représentés par des "clouds") pour permettre une communication sécurisée via un tunnel VPN IPSec.
+
+* Clouds : Ils représentent des réseaux externes ou Internet, facilitant l'établissement d'un tunnel VPN IPSec sécurisé entre l'intranet et l'extranet.
+
+* Serveurs : Dans l'intranet, un serveur héberge des services essentiels tels que le Contrôleur de Domaine (DC), DNS et DHCP. Dans l'extranet, un autre serveur fournit des services via un Serveur Web et un Serveur de Fichiers. Ces serveurs jouent un rôle central pour assurer la disponibilité des services réseau dans les deux environnements.
+
+* Switches : Deux switches sont déployés derrière le pare-feu de l'intranet. Le premier switch est utilisé pour le routage inter-VLAN et le routage réseau, tandis que le second gère la connectivité entre différents VLANs.
+
+* Clients Windows : Trois machines clientes Windows sont réparties sur différents VLANs pour valider plusieurs aspects critiques du réseau.
