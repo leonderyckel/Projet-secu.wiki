@@ -13,3 +13,12 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 * Switches : Deux switches sont déployés derrière le pare-feu de l'intranet. Le premier switch est utilisé pour le routage inter-VLAN et le routage réseau, tandis que le second gère la connectivité entre différents VLANs.
 
 * Clients Windows : Trois machines clientes Windows sont réparties sur différents VLANs pour valider plusieurs aspects critiques du réseau.
+
+### Détails de la configuration
+
+
+* Active Directory, DNS et DHCP : Ces services sont hébergés sur un serveur dans la DMZ du site LAN, garantissant que les utilisateurs des VLANs Médecins et Secrétaires peuvent rejoindre le domaine, obtenir des adresses IP et résoudre des noms de domaine. La centralisation de ces services simplifie la gestion et améliore les performances du réseau.
+
+* File server and web server : Ces serveurs sont déployés sur le site extranet pour une haute disponibilité et un accès à distance. Cependant, l'accès à ces serveurs est restreint pour les utilisateurs du VLAN Patients, renforçant ainsi la segmentation entre les différents groupes d'utilisateurs.
+
+* Tunnel VPN IPSec : Un tunnel VPN IPSec site to site est configuré entre les pare-feux pfSense des sites LAN et extranet. Seul le trafic autorisé provenant des VLANs Médecins et Secrétaires est autorisé à traverser le tunnel vers le site Cloud. En revanche, le trafic provenant du VLAN Patients est explicitement bloqué pour l'accès au tunnel VPN. Le site meditechbelgica.be reste disponible pour les patients
