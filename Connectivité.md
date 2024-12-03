@@ -15,4 +15,4 @@ VLAN Secrétaire (VLAN 20) :
 
 <img src="https://github.com/user-attachments/assets/e9c79194-3d0c-4bc9-bdc0-53ce3c856ea0" alt="description de l'image" width="500"> <br>
 
-
+* Statistiques du VPN IPSec : Les statistiques du pare-feu pfSense montrent que le trafic provenant du PC Secrétaire est passé par le tunnel VPN IPSec, comme prévu.
