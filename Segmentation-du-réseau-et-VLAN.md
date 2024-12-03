@@ -17,3 +17,5 @@ VLAN Patients (VLAN 30) :
 Les utilisateurs de ce VLAN n’ont pas accès aux serveurs de la DMZ ni aux serveurs Web et de fichiers situés dans l'extranet.
 Ils ont uniquement accès à Internet.
 Pour appliquer cette restriction, le pare-feu pfSense est configuré pour bloquer le trafic provenant du VLAN Patients vers les serveurs de la DMZ et empêcher l'accès au tunnel VPN IPSec vers l'extranet.
+
+Ainsi, tous les utilisateurs pour les médecins et les secrétaires seront créés sur le serveur principal Active Directory, puis se connecteront sur les appareils clients.
