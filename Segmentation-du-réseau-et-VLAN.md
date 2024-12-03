@@ -13,7 +13,7 @@ Configuration de chaque VLAN :
 Ces VLAN sont configurés pour avoir accès aux serveurs de la DMZ, nécessaires pour les services d’authentification, DHCP et DNS. Les utilisateurs de ces VLAN s'authentifient via Active Directory sur le contrôleur de domaine. Leurs appareils reçoivent des adresses IP à partir du serveur DHCP.
 
 
-VLAN Patients (VLAN 30) :
+* VLAN Patients (VLAN 30) :
 
 Les utilisateurs de ce VLAN n’ont pas accès aux serveurs de la DMZ ni aux serveurs Web et de fichiers situés dans l'extranet.
 Ils ont uniquement accès à Internet.
