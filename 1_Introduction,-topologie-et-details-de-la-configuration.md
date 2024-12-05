@@ -5,7 +5,7 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 ### topologie 
 
 
-<img src="https://github.com/user-attachments/assets/0327a3f9-2fb6-4d67-8874-04aa6b9e8d8c" alt="description de l'image" width="1000">
+<img src="https://github.com/user-attachments/assets/f14363b2-4e8d-49f8-b0a8-b29503812929" alt="description de l'image" width="1000">
 
 
 * Pare-feux pfSense : Deux pare-feux pfSense sont déployés, jouant le rôle de dispositifs de sécurité périmétriques. Ils sont connectés à l'intranet et à l'extranet (représentés par des "clouds") pour permettre une communication sécurisée via un tunnel VPN IPSec.
