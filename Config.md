@@ -82,5 +82,10 @@
 
 ![Capture d’écran 2024-12-05 190100](https://github.com/user-attachments/assets/0f7f4e91-7d13-4a6a-90e3-b49fd042766e)
 
-## Remote network
+## Switchs
+
+[switch1.txt](https://github.com/user-attachments/files/18029993/switch1.txt)
+
+[switch2.txt](https://github.com/user-attachments/files/18029995/switch2.txt)
+
 
