@@ -57,3 +57,30 @@
 ### status
 
 ![Capture d’écran 2024-12-05 180936](https://github.com/user-attachments/assets/eec642a1-92d7-40cd-8646-053c323520af)
+
+## DMZ
+
+### active directory
+
+
+![Capture d’écran 2024-12-05 184215](https://github.com/user-attachments/assets/63eeafef-9d8a-4c03-a49c-763046bde330)
+![Capture d’écran 2024-12-05 184810](https://github.com/user-attachments/assets/5035a98d-55f3-475e-8e0e-0408e1ae965e)
+![Capture d’écran 2024-12-05 184151](https://github.com/user-attachments/assets/9255b923-b1da-47fa-b9cc-fb9d7887d6bc)
+
+### dhcp
+
+![Capture d’écran 2024-12-05 185032](https://github.com/user-attachments/assets/62f6bd3a-04f1-4802-a274-3f1261f1e990)
+
+
+### dns
+
+![Capture d’écran 2024-12-05 185454](https://github.com/user-attachments/assets/fd471daf-2a0c-4a28-9cbe-950aea67779e)
+![Capture d’écran 2024-12-05 185335](https://github.com/user-attachments/assets/4f070b59-c0e5-4371-bc88-5cacece8efc5)
+
+
+## File server 
+
+![Capture d’écran 2024-12-05 190100](https://github.com/user-attachments/assets/0f7f4e91-7d13-4a6a-90e3-b49fd042766e)
+
+## Remote network
+
