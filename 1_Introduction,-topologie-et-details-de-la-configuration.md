@@ -19,15 +19,34 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 <img src="https://github.com/user-attachments/assets/36c78bef-9081-4250-a037-cc19ce728fe0" alt="description de l'image" width="1000">
 
 
-* Pare-feux pfSense : Deux pare-feux pfSense sont déployés, jouant le rôle de dispositifs de sécurité périmétriques. Ils sont connectés à l'intranet et à l'extranet (représentés par des "clouds") pour permettre une communication sécurisée via un tunnel VPN IPSec.
+* Structure Générale : Le réseau est divisé en plusieurs sous-réseaux distincts, chacun dédié à un usage spécifique : médecins, secrétaires, patients, et la DMZ. Chaque sous-réseau possède une plage d'adresses IP spécifique pour simplifier la gestion et renforcer la sécurité.
 
-* Clouds : Ils représentent des réseaux externes ou Internet, facilitant l'établissement d'un tunnel VPN IPSec sécurisé entre l'intranet et l'extranet.
+* Médecins (192.168.10.0) : Réservé aux professionnels médicaux, ce sous-réseau permet un accès sécurisé aux dossiers médicaux via des règles strictes de filtrage.
 
-* Serveurs : Dans l'intranet, un serveur héberge des services essentiels tels que l' active directory, DNS et DHCP. Dans l'extranet, un autre serveur fournit des services via un Serveur Web et un Serveur de Fichiers. Ces serveurs jouent un rôle central pour assurer la disponibilité des services réseau dans les deux environnements.
+* Secrétaires (192.168.20.0) : Utilisé pour les tâches administratives et la gestion des rendez-vous, avec des restrictions sur l'accès aux données sensibles.
 
-* Switches : Deux switches sont déployés derrière le pare-feu de l'intranet. Le premier switch est utilisé pour le routage inter-VLAN et le routage réseau, tandis que le second gère la connectivité entre différents VLANs.
+*  Patients (192.168.30.0) : Permet aux patients d'accéder au WiFi sans compromettre la sécurité des autres réseaux internes.
 
-* Clients Windows : Trois machines clientes Windows sont réparties sur différents VLANs pour valider plusieurs aspects critiques du réseau.
+* DMZ (192.168.2.0) : Cette zone critique héberge des services essentiels tels que les serveurs Active Directory, DHCP, et DNS, garantissant un contrôle centralisé des ressources réseau.
+
+* VPN : Un VPN IPsec de type site-à-site relie le site principal à un site distant, sécurisant les échanges de données entre les deux. Un VPN client-à-site permet également aux collaborateurs distants d'accéder au réseau interne en toute sécurité.
+
+* Infrastructure Sécurisée : Un pare-feu (firewall) central gère les flux entre ces zones, appliquant des règles strictes pour interdire tout trafic non autorisé.
+
+* Flux Interne (Intranet) :
+Les médecins accèdent aux dossiers médicaux hébergés sur un serveur dédié sur l'autre site. 
+Les secrétaires peuvent accéder aux services administratifs sur un serveur dédié sur l'autre site.
+
+* Flux entre la DMZ et l’Intranet :
+Les requêtes DNS et DHCP transitent entre la DMZ et les sous-réseaux internes pour résoudre les noms de domaine et attribuer dynamiquement des adresses IP.L'accès au serveur Active Directory est limité aux dispositifs autorisés, garantissant une gestion centralisée et sécurisée des utilisateurs.
+
+
+Le site web externe de la maison médicale est accessible aux patients pour la prise de rendez-vous. Ce trafic est isolé dans la DMZ pour protéger les ressources internes.
+
+* Flux VPN :
+
+Les communications entre le site principal et le site distant sont chiffrées grâce au VPN IPsec, permettant un transfert sécurisé des données médicales.
+Les utilisateurs distants accédant via le VPN client-à-site peuvent interagir avec les ressources internes de manière sécurisée, tout en étant soumis aux mêmes règles de filtrage que les utilisateurs locaux.
 
 ### Détails de la configuration
 
