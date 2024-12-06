@@ -62,5 +62,12 @@ Pour le VLAN Patients, nous avons testé l'accès restreint en tentant de pingue
 * Accès au serveur de gestion administrative et de dossier médicaux: 
 comme prévu les patients ne peuvent pas accèder à cela.
 
+<img src="https://github.com/user-attachments/assets/037b798f-21e8-4798-a034-49f48d859bdc" alt="description de l'image" width="500"> <br>
+<img src="https://github.com/user-attachments/assets/f163ce00-ad59-4cb7-a8db-82ca40a6b17a" alt="description de l'image" width="500"> <br>
+
+## **Pc à distance :** 
+
+<img src="https://github.com/user-attachments/assets/6dc939e0-23d0-41ff-bd0d-f7b272a7bd5c" alt="description de l'image" width="500"> <br>
+<img src="https://github.com/user-attachments/assets/17f5b7d6-5598-4e07-be8c-6c516449a1f4" alt="description de l'image" width="500"> <br>
 
 
