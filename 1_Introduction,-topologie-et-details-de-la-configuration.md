@@ -1,6 +1,6 @@
 
 ### Introduction
-Dans cette documentation, nous allons décrire en détail la topologie réseau et la configuration que nous avons mises en place pour notre infrastructure  dans GNS3. Nous avons intégré des pare-feux pfSense en tant que dispositifs de sécurité périmétriques, avec un tunnel VPN IPSec pour connecter les deux sites (intranet et extranet). La topologie est organisée en plusieurs segments, notamment le LAN, la DMZ et des VLAN, avec différents serveurs que nous avons configurés pour fournir des services essentiels tels que le Contrôleur de Domaine, DNS, DHCP, Serveur de fichiers et Serveur Web. Cette configuration assure une connectivité sécurisée et un routage efficace entre les deux sites.
+Dans cette documentation, nous allons décrire en détail la topologie réseau et la configuration que nous avons mises en place pour notre infrastructure  dans GNS3. Nous avons intégré des pare-feux pfSense en tant que dispositifs de sécurité périmétriques, avec un tunnel VPN IPSec pour connecter les deux sites. La topologie est organisée en plusieurs segments, notamment le LAN, la DMZ et des VLAN, avec différents serveurs que nous avons configurés pour fournir des services essentiels tels que le Contrôleur de Domaine, DNS, DHCP, Serveur Web, gestion administrative et dossier medicaux. Cette configuration assure une connectivité sécurisée et un routage efficace entre les deux sites et le pc à distance.
 
 ### Notre projet dans gns3
 
@@ -44,7 +44,7 @@ Le site web externe de la maison médicale est accessible aux patients pour la p
 
 * Flux VPN :
 
-Les communications entre le site principal et le site distant sont chiffrées grâce au VPN IPsec, permettant un transfert sécurisé des données médicales.
+Les communications entre les deux sont chiffrées grâce au VPN IPsec, permettant un transfert sécurisé des données médicales.
 Les utilisateurs distants accédant via le VPN client-à-site peuvent interagir avec les ressources internes de manière sécurisée, tout en étant soumis aux mêmes règles de filtrage que les utilisateurs locaux.
 
 ### Détails de la configuration
