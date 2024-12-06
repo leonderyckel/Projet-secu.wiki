@@ -1,6 +1,6 @@
 ### Connectivité des utilisateurs distants avec le VPN IPSec
 
-Nous avons configuré un VPN IPSec sur le pare-feu pfSense du site Cloud afin de faciliter l'authentification des utilisateurs distants et d'assurer des connexions sécurisées aux serveurs de fichiers et web.
+Nous avons configuré un VPN IPSec sur le pare-feu pfSense du site afin de faciliter l'authentification des utilisateurs distants et d'assurer des connexions sécurisées aux serveurs de fichiers et de dossier.
 La capture d'écran suivante illustre l'établissement réussi de la connexion.
 
 <img src="https://github.com/user-attachments/assets/c199db31-4a2a-4573-ae35-6e66258d9631" alt="description de l'image" width="500">
