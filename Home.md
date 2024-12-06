@@ -1,1 +1,1 @@
-/
+Auteur: Léon de Ryckel, Gaspard Derruine, Lilian Devroye
