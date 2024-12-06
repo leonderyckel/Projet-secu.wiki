@@ -25,13 +25,20 @@
 
 ![Capture d’écran 2024-12-05 174243](https://github.com/user-attachments/assets/90170c10-7527-4e73-a093-a455661992bd)
 ![Capture d’écran 2024-12-05 174323](https://github.com/user-attachments/assets/a948fc62-2622-48a8-8f5b-ea63b9f1ad5f)
+![image](https://github.com/user-attachments/assets/862bc88f-fa23-4d61-9a09-dd088837da39)
+![image](https://github.com/user-attachments/assets/4ce4cfd4-c38e-4b5f-aa22-434b2a4d3ebc)
+
+
+
 
 ### rules
 
-![Capture d’écran 2024-12-05 180011](https://github.com/user-attachments/assets/7b999b0b-26c7-469c-83a7-4164bb595d54)
-![Capture d’écran 2024-12-05 175246](https://github.com/user-attachments/assets/65dca3fb-ee43-43b0-9392-861d21f3ed88)
-![Capture d’écran 2024-12-05 175307](https://github.com/user-attachments/assets/a5468cc5-26e9-4f37-9465-18c871cab002)
-![Capture d’écran 2024-12-05 175810](https://github.com/user-attachments/assets/510829dd-2c1b-486e-9cad-ade9865ee74f)
+![image](https://github.com/user-attachments/assets/e2dd1b66-1d89-422a-9486-4df0607d11c3)
+![image](https://github.com/user-attachments/assets/88445b5d-08bf-4f19-afd1-e69cd7014a5f)
+![image](https://github.com/user-attachments/assets/bad4bf9f-cfe7-4770-9694-14b58267a3b4)
+![image](https://github.com/user-attachments/assets/e059b50a-7b97-482d-9b98-8ad9bcf85e04)
+![image](https://github.com/user-attachments/assets/6c8fccc4-d16c-4e6b-804b-38cf99ed1586)
+
 
 ### nat
 
@@ -45,7 +52,7 @@
 ![Capture d’écran 2024-12-05 180501](https://github.com/user-attachments/assets/ae2ad0b7-14b7-4af4-86ce-237c5ef8e50a)
 ![Capture d’écran 2024-12-05 180513](https://github.com/user-attachments/assets/ae8e2609-4326-4a2c-9939-68c43113a6af)
 ![Capture d’écran 2024-12-05 180523](https://github.com/user-attachments/assets/12cd61d8-d340-45ad-bbae-613e5ce71fbd)
-![Capture d’écran 2024-12-05 180818](https://github.com/user-attachments/assets/4411a9f5-1562-424a-988f-cc4061f714ab)
+![image](https://github.com/user-attachments/assets/d87d7f4b-0d80-4bac-9ad9-8fb4403afd5e)
 ![Capture d’écran 2024-12-05 180328](https://github.com/user-attachments/assets/de01576a-8466-48c5-ac79-c68a42a5d70d)
 
 
