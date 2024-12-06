@@ -2,10 +2,21 @@
 ### Introduction
 Dans cette documentation, nous allons décrire en détail la topologie réseau et la configuration que nous avons mises en place pour notre infrastructure  dans GNS3. Nous avons intégré des pare-feux pfSense en tant que dispositifs de sécurité périmétriques, avec un tunnel VPN IPSec pour connecter les deux sites (intranet et extranet). La topologie est organisée en plusieurs segments, notamment le LAN, la DMZ et des VLAN, avec différents serveurs que nous avons configurés pour fournir des services essentiels tels que le Contrôleur de Domaine, DNS, DHCP, Serveur de fichiers et Serveur Web. Cette configuration assure une connectivité sécurisée et un routage efficace entre les deux sites.
 
-### topologie 
+### Notre projet dans gns3
 
 
-<img src="https://github.com/user-attachments/assets/f14363b2-4e8d-49f8-b0a8-b29503812929" alt="description de l'image" width="1000">
+
+
+<img src="https://github.com/user-attachments/assets/f0dea36d-f30f-4ff9-a157-3ca55a3102dc" alt="description de l'image" width="1000">
+
+### Topologie
+
+<img src="https://github.com/user-attachments/assets/e111800c-f2de-41b4-9bd7-f72bb3c85eec" alt="description de l'image" width="1000">
+
+### Flux
+
+
+<img src="https://github.com/user-attachments/assets/36c78bef-9081-4250-a037-cc19ce728fe0" alt="description de l'image" width="1000">
 
 
 * Pare-feux pfSense : Deux pare-feux pfSense sont déployés, jouant le rôle de dispositifs de sécurité périmétriques. Ils sont connectés à l'intranet et à l'extranet (représentés par des "clouds") pour permettre une communication sécurisée via un tunnel VPN IPSec.
