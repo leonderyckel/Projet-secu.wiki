@@ -7,6 +7,7 @@ La capture d'écran suivante illustre l'établissement réussi de la connexion.
 <img src="https://github.com/user-attachments/assets/dc40c08a-e5ca-4879-ac66-cbfa5e55d9db" alt="description de l'image" width="500">
 
 Ensuite, nous testerons la connectivité en effectuant un ping vers le serveur de fichiers depuis l'utilisateur distant et en accédant au serveur web.
+
 <img src="https://github.com/user-attachments/assets/d2d29cab-28e8-4b66-a144-a486310c7117" alt="description de l'image" width="500">
 <img src="https://github.com/user-attachments/assets/a8766b72-1929-4219-bfd4-783b5bbfd573" alt="description de l'image" width="500">
 
