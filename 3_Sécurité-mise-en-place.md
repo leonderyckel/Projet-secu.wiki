@@ -11,7 +11,9 @@ Le VLAN Patients est bloqué pour l'accès aux ressources critiques telles que l
 Les VLANs Médecins et Secrétaires ont un accès sécurisé aux serveurs critiques via le tunnel VPN IPSec. Les medecins sur site et connecté à distance sont les seuls à pouvoir accèder au serveur de dossier medicaux tandis que les secretaire et les medecins peuvent acceder au serveur de gestion administrative.
 Les VLANs Patients sont limités à des services spécifiques comme DHCP et les services web.
 Avantage en matière de sécurité : L'application de règles strictes garantit que seul le trafic autorisé est permis, réduisant ainsi le risque d'accès non autorisé, de fuite de données ou d'attaques.
+
 <br>
+
 **3. Tunnel VPN IPSec pour une communication sécurisée site-à-site**
 <br>
 Mise en œuvre : Un tunnel VPN IPSec a été configuré entre les pare-feux pfSense des sites LAN et Cloud, chiffrant toutes les données en transit et garantissant une communication sécurisée entre les sites. Seul le trafic des VLANs Médecins et Secrétaires est autorisé à traverser le tunnel vers les serveurs de fichiers et web hébergés sur le site Cloud. Le trafic du VLAN Patients est restreint au port HTTP dans le tunnel VPN, les autres ports étant explicitement bloqués.
