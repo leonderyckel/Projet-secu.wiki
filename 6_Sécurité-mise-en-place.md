@@ -27,7 +27,7 @@ Mise en œuvre : Les journaux des pare-feux pfSense sont régulièrement surveil
 Avantage en matière de sécurité : Une surveillance continue et une analyse des journaux permettent d'identifier et de répondre rapidement aux menaces de sécurité, assurant ainsi une atténuation rapide des risques et la conformité aux politiques de sécurité. <br>
 
 **6. Chiffrement fort pour les données en transit**  <br>
-Mise en œuvre : Le tunnel VPN IPSec garantit que toutes les données transmises entre le site LAN et le site Cloud sont chiffrées à l'aide d'algorithmes cryptographiques robustes (par exemple, AES-256). Cela protège les données sensibles contre tout accès non autorisé pendant leur transit sur Internet.
+Mise en œuvre : Le tunnel VPN IPSec garantit que toutes les données transmises entre les deux sites sont chiffrées à l'aide d'algorithmes cryptographiques robustes (par exemple, AES-256). Cela protège les données sensibles contre tout accès non autorisé pendant leur transit sur Internet.
 Avantage en matière de sécurité : Le chiffrement garantit la confidentialité, l’intégrité et l’authenticité des données, les protégeant contre les écoutes ou les falsifications. <br>
 
 **7. Contrôle d'accès des utilisateurs et principe du moindre privilège <br>**
