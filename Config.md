@@ -7,7 +7,8 @@
 
 
 ### rules
-![Capture d’écran 2024-12-05 182338](https://github.com/user-attachments/assets/486b021d-9d42-4fcd-bf1e-ddbd067819a7)
+
+![Capture d’écran 2024-12-05 182338](https://github.com/user-attachments/assets/c98189c3-db43-4682-af7e-3bc1e4400497)
 ![Capture d’écran 2024-12-05 182407](https://github.com/user-attachments/assets/880a0378-ffb3-457b-b846-74636502b6cf)
 ![Capture d’écran 2024-12-05 182510](https://github.com/user-attachments/assets/2d8b1440-09cd-43fa-8b85-121907a09d07)
 ![Capture d’écran 2024-12-05 182149](https://github.com/user-attachments/assets/5ea53fe1-0f0c-4cba-83af-6f4c2e03c6a9)
@@ -15,7 +16,7 @@
 
 ### VPN
 
-![Capture d’écran 2024-12-05 182731](https://github.com/user-attachments/assets/70c3d31f-8069-4fae-be16-1cd5c7712eed)
+![Capture d’écran 2024-12-05 182731](https://github.com/user-attachments/assets/2a2d78ba-0519-45b6-8b8c-7cae6248dde4)
 
 
 ## Pfsense site
