@@ -97,3 +97,5 @@ Ensuite, nous testerons la connectivité en effectuant un ping vers le serveur d
 ### Connectivité des deux sites distants avec le VPN IPSec
 
 Nos 2 sites sont relié via le VPN IPSec
+
+<img src="https://github.com/user-attachments/assets/cefb6406-757e-48a8-87da-3f4bf16043c6" alt="description de l'image" width="500">
