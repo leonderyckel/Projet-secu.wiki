@@ -1,6 +1,6 @@
 Répartition des rôles :
 
-Léon : Conception de l'infrastructure, configuration du VPN et des pare-feu avec pfSense, mise en place et configuration du serveur dans la DMZ <br>
+Léon : Conception de l'infrastructure, configuration des VPN et des pare-feu avec pfSense, mise en place et configuration du serveur dans la DMZ <br>
 Lilian : Configuration et adressage du réseau, mise en place et configuration du serveur dans la DMZ. <br>
 Gaspard : Réalisation des schémas, configuration du serveur de fichiers, du serveur de gestion administrative, et du serveur de dossiers médicaux. <br>
 
