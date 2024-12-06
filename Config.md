@@ -78,7 +78,7 @@
 ![Capture d’écran 2024-12-05 185335](https://github.com/user-attachments/assets/4f070b59-c0e5-4371-bc88-5cacece8efc5)
 
 
-## File server 
+## File server, Gestion administrative, Dossier medicaux
 
 ![Capture d’écran 2024-12-05 190100](https://github.com/user-attachments/assets/0f7f4e91-7d13-4a6a-90e3-b49fd042766e)
 
@@ -87,5 +87,7 @@
 [switch1.txt](https://github.com/user-attachments/files/18029993/switch1.txt)
 
 [switch2.txt](https://github.com/user-attachments/files/18029995/switch2.txt)
+
+
 
 
