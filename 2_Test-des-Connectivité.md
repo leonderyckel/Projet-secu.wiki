@@ -11,9 +11,13 @@ Pour vérifier la configuration, nous avons effectué les tests suivants :
 
 <img src="https://github.com/user-attachments/assets/c4f7356a-2af9-4bca-bf88-7d33b869b1c5" alt="description de l'image" width="500">
 
-* Accès au serveur web : La page web hébergée sur meditechbelgica.be était accessible depuis le PC Secrétaire, indiquant un accès réussi au serveur web.
+* Accès au serveur web : La page web hébergée sur meditechbelgica.be (192.168.4.2) était accessible depuis le PC Secrétaire, indiquant un accès réussi au serveur web.
 
 <img src="https://github.com/user-attachments/assets/e9c79194-3d0c-4bc9-bdc0-53ce3c856ea0" alt="description de l'image" width="500"> <br>
+
+* Accès au serveur de gestion administrative: La page web hébergée sur le serveur (192.168.6.2) était accessible depuis le PC Secrétaire, indiquant un accès réussi au serveur de gestion.
+
+<img src="https://github.com/user-attachments/assets/b528abfd-d792-4fda-9c12-2c51f0f909b6" alt="description de l'image" width="500"> <br>
 
 * Statistiques du VPN IPSec : Les statistiques du pare-feu pfSense montrent que le trafic provenant du PC Secrétaire est passé par le tunnel VPN IPSec, comme prévu.
 
