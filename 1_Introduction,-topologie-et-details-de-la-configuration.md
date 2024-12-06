@@ -18,7 +18,7 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 <img src="https://github.com/user-attachments/assets/36c78bef-9081-4250-a037-cc19ce728fe0" alt="description de l'image" width="1000">
 
 
-* Structure Générale : Le réseau est divisé en plusieurs sous-réseaux distincts, chacun dédié à un usage spécifique : médecins, secrétaires, patients, et la DMZ. Chaque sous-réseau possède une plage d'adresses IP spécifique pour simplifier la gestion et renforcer la sécurité.
+* Structure Générale : Le réseau est divisé en plusieurs sous-réseaux distincts, chacun dédié à un usage spécifique : médecins, secrétaires, patients, et la DMZ. Chaque sous-réseau possède une plage d'adresses IP spécifique pour simplifier la gestion et renforcer la sécurité. Nos deux site sont connecté via vpn Ipsec
 
 * Médecins (192.168.10.0) : Réservé aux professionnels médicaux, ce sous-réseau permet un accès sécurisé aux dossiers médicaux via des règles strictes de filtrage.
 
@@ -28,7 +28,7 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 
 * DMZ (192.168.2.0) : Cette zone critique héberge des services essentiels tels que les serveurs Active Directory, DHCP, et DNS, garantissant un contrôle centralisé des ressources réseau.
 
-* VPN : Un VPN IPsec de type site-à-site relie le site principal à un site distant, sécurisant les échanges de données entre les deux. Un VPN client-à-site permet également aux collaborateurs distants d'accéder au réseau interne en toute sécurité.
+* VPN : Un VPN IPsec de type site-à-site relie le site principal au site distant, sécurisant les échanges de données entre les deux. Un VPN client-à-site permet également aux collaborateurs distants d'accéder au réseau interne en toute sécurité.
 
 * Infrastructure Sécurisée : Un pare-feu (firewall) central gère les flux entre ces zones, appliquant des règles strictes pour interdire tout trafic non autorisé.
 
@@ -93,3 +93,7 @@ Ensuite, nous testerons la connectivité en effectuant un ping vers le serveur d
 
 <img src="https://github.com/user-attachments/assets/d2d29cab-28e8-4b66-a144-a486310c7117" alt="description de l'image" width="500">
 <img src="https://github.com/user-attachments/assets/a8766b72-1929-4219-bfd4-783b5bbfd573" alt="description de l'image" width="500">
+
+### Connectivité des deux sites distants avec le VPN IPSec
+
+Nos 2 sites sont relié via le VPN IPSec
