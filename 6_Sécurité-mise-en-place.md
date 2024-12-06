@@ -6,9 +6,9 @@ Avantage en matière de sécurité : L'isolation des actifs critiques (Active Di
 
 **2. Règles de pare-feu strictes et contrôle d'accès**
 <br>
-Mise en œuvre : Des pare-feux pfSense ont été déployés sur le site LAN et le site Cloud pour gérer le flux de trafic entre les VLANs et le tunnel VPN IPSec. Des règles spécifiques ont été appliquées pour restreindre l'accès entre VLANs et imposer le principe du moindre privilège :
+Mise en œuvre : Des pare-feux pfSense ont été déployés sur les deux sites pour gérer le flux de trafic entre les VLANs et le tunnel VPN IPSec. Des règles spécifiques ont été appliquées pour restreindre l'accès entre VLANs et imposer le principe du moindre privilège :
 Le VLAN Patients est bloqué pour l'accès aux ressources critiques telles que le contrôleur de domaine, DNS, DHCP et le serveur de fichiers.
-Les VLANs Médecins et Secrétaires ont un accès sécurisé aux serveurs critiques via le tunnel VPN IPSec.
+Les VLANs Médecins et Secrétaires ont un accès sécurisé aux serveurs critiques via le tunnel VPN IPSec. Les medecins sur site et connecté à distance sont les seuls à pouvoir accèder au serveur de dossier medicaux tandis que les secretaire et les medecins peuvent acceder au serveur de gestion administrative.
 Les VLANs Patients sont limités à des services spécifiques comme DHCP et les services web.
 Avantage en matière de sécurité : L'application de règles strictes garantit que seul le trafic autorisé est permis, réduisant ainsi le risque d'accès non autorisé, de fuite de données ou d'attaques.
 <br>
