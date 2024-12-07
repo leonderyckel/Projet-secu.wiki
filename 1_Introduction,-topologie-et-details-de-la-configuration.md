@@ -19,7 +19,7 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 <img src="https://github.com/user-attachments/assets/06c9d250-1df9-4195-86d3-c16b17c21c03" alt="description de l'image" width="1000">
 
 
-* Structure Générale : Le réseau est divisé en plusieurs sous-réseaux distincts, chacun dédié à un usage spécifique : médecins, secrétaires, patients, et la DMZ. Chaque sous-réseau possède une plage d'adresses IP spécifique pour simplifier la gestion et renforcer la sécurité. Nos deux site sont connecté via vpn Ipsec
+* Structure Générale : Le réseau est divisé en 2 sites, le premier contient plusieurs sous-réseaux distincts, chacun dédié à un usage spécifique : médecins, secrétaires, patients, et la DMZ. Chaque sous-réseau possède une plage d'adresses IP spécifique pour simplifier la gestion et renforcer la sécurité. Le deuxieme site contient differents serveur avec chacun dédié à un usage différent. Nos deux site sont connecté via vpn Ipsec. Nous avons aussi un Pc à distance qui permet aux médecins d'accèder au file server ainsi qu'au serveur de dossier medicaux. Ce pc à distance est connecté via vpn Ipsec.
 
 * Médecins (192.168.10.0) : Réservé aux professionnels médicaux, ce sous-réseau permet un accès sécurisé aux dossiers médicaux via des règles strictes de filtrage.
 
