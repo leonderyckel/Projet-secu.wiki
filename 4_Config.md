@@ -34,7 +34,7 @@
 ### rules
 
 ![image](https://github.com/user-attachments/assets/e2dd1b66-1d89-422a-9486-4df0607d11c3)
-![image](https://github.com/user-attachments/assets/88445b5d-08bf-4f19-afd1-e69cd7014a5f)
+![image](https://github.com/user-attachments/assets/1de6ad9e-b840-48ee-92c0-471ec3a9e3f7)
 ![image](https://github.com/user-attachments/assets/bad4bf9f-cfe7-4770-9694-14b58267a3b4)
 ![image](https://github.com/user-attachments/assets/e059b50a-7b97-482d-9b98-8ad9bcf85e04)
 ![image](https://github.com/user-attachments/assets/6c8fccc4-d16c-4e6b-804b-38cf99ed1586)
