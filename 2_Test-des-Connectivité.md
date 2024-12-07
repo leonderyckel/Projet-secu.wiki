@@ -67,7 +67,7 @@ comme prévu les patients ne peuvent pas accèder à cela.
 
 ## **Pc à distance :** 
 
-<img src="https://github.com/user-attachments/assets/6dc939e0-23d0-41ff-bd0d-f7b272a7bd5c" alt="description de l'image" width="500"> <br>
-<img src="https://github.com/user-attachments/assets/17f5b7d6-5598-4e07-be8c-6c516449a1f4" alt="description de l'image" width="500"> <br>
+<img src="https://github.com/user-attachments/assets/4267122b-7d51-4a8a-abbe-d7fb355e6bb7" alt="description de l'image" width="500"> <br>
+<img src="https://github.com/user-attachments/assets/de0767f6-edfe-42a0-b026-e56668085f55" alt="description de l'image" width="500"> <br>
 
 
