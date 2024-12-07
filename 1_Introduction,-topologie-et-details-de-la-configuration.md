@@ -52,7 +52,7 @@ Les utilisateurs distants accédant via le VPN client-à-site peuvent interagir 
 
 * Active Directory, DNS et DHCP : Ces services sont hébergés sur un serveur dans la DMZ du site LAN, garantissant que les utilisateurs des VLANs Médecins et Secrétaires peuvent rejoindre le domaine, obtenir des adresses IP et résoudre des noms de domaine. La centralisation de ces services simplifie la gestion et améliore les performances du réseau.
 
-* File server, gestion administrative et dossier medicaux : Ces serveurs sont déployés sur le site extranet pour une haute disponibilité et un accès à distance. Cependant, l'accès à ces serveurs est restreint pour les utilisateurs du VLAN Patients ceux-ci peuvent seulement acceder au file server via le port 80 pour accéder au site web, renforçant ainsi la segmentation entre les différents groupes d'utilisateurs. Les dossier medicaux sont seulement disponible aux medecins se connectant depuis le site ou a distance tandis que le serveur de gestion administrative est accessible au medecin et au secretaire.
+* File server, gestion administrative et dossier medicaux : Ces serveurs sont déployés sur le site pour une haute disponibilité et un accès à distance. Cependant, l'accès à ces serveurs est restreint pour les utilisateurs du VLAN Patients ceux-ci peuvent seulement acceder au file server via le port 80 pour accéder au site web, renforçant ainsi la segmentation entre les différents groupes d'utilisateurs. Les dossier medicaux sont seulement disponible aux medecins se connectant depuis le site ou a distance tandis que le serveur de gestion administrative est accessible au medecin et au secretaire.
 
 * Tunnel VPN IPSec : Un tunnel VPN IPSec site to site est configuré entre les pare-feux pfSense des sites LAN et extranet. Seul le trafic autorisé provenant des VLANs Médecins et Secrétaires est autorisé à traverser le tunnel vers le site Cloud. En revanche, le trafic provenant du VLAN Patients est explicitement bloqué pour l'accès au tunnel VPN. Le site meditechbelgica.be reste disponible pour les patients
 
@@ -65,7 +65,7 @@ L'intranet est divisé en trois VLAN pour séparer différents groupes d'utilisa
 * VLAN 20 : Pour les Secrétaires <br>
 * VLAN 30 : Pour les Patients <br> 
 
-De plus, un segment DMZ est présent sur l'intranet, où se trouvent les serveurs critiques tels que l'active directory, le serveur DNS et le serveur DHCP.
+De plus, un segment DMZ est présent sur le site interne, où se trouvent les serveurs critiques tels que l'active directory, le serveur DNS et le serveur DHCP.
 
 Configuration de chaque VLAN :
 * VLAN Médecins et Secrétaires (VLAN 10 et VLAN 20) :
@@ -76,7 +76,7 @@ Ainsi, tous les utilisateurs pour les médecins et les secrétaires seront cré�
 
 * VLAN Patients (VLAN 30) :
 
- Les utilisateurs de ce VLAN sont restreints dans leur accès aux serveurs de la DMZ (contrôleur de domaine, DNS et DHCP), ainsi qu'aux serveurs de fichiers et web hébergés sur le site Cloud. Ils sont limités à un accès internet uniquement. Le pare-feu pfSense sur le site LAN est configuré avec des règles empêchant le trafic provenant du VLAN Patients vers les serveurs de la DMZ et bloquant l'accès au tunnel VPN IPSec vers le site Cloud. Une capture d'écran ci-dessous montre les règles spécifiques du pare-feu bloquant ce trafic.
+ Les utilisateurs de ce VLAN sont restreints dans leur accès aux serveurs de la DMZ (contrôleur de domaine, DNS et DHCP), ainsi qu'aux serveurs de fichiers et web hébergés sur le site de droite. Ils sont limités à un accès internet uniquement. Le pare-feu pfSense sur le site intranet est configuré avec des règles empêchant le trafic provenant du VLAN Patients vers les serveurs de la DMZ et bloquant l'accès au tunnel VPN IPSec vers le site Cloud. Une capture d'écran ci-dessous montre les règles spécifiques du pare-feu bloquant ce trafic.
 
 <img src="https://github.com/user-attachments/assets/992d986e-edd0-42fe-9da0-23b49deafb7d" alt="description de l'image" width="500">
 
