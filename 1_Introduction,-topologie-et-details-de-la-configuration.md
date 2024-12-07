@@ -15,7 +15,7 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 ### Flux
 
 
-<img src="https://github.com/user-attachments/assets/36c78bef-9081-4250-a037-cc19ce728fe0" alt="description de l'image" width="1000">
+<img src="https://github.com/user-attachments/assets/06c9d250-1df9-4195-86d3-c16b17c21c03" alt="description de l'image" width="1000">
 
 
 * Structure Générale : Le réseau est divisé en plusieurs sous-réseaux distincts, chacun dédié à un usage spécifique : médecins, secrétaires, patients, et la DMZ. Chaque sous-réseau possède une plage d'adresses IP spécifique pour simplifier la gestion et renforcer la sécurité. Nos deux site sont connecté via vpn Ipsec
