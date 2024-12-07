@@ -1,4 +1,4 @@
-## Pfsense intranet
+## Pfsense site 1
 ### interfaces
 
 ![Capture d’écran 2024-12-05 182004](https://github.com/user-attachments/assets/0a946928-344e-4d3e-9c44-a5d8f62451c6)
@@ -19,7 +19,7 @@
 ![Capture d’écran 2024-12-05 182731](https://github.com/user-attachments/assets/2a2d78ba-0519-45b6-8b8c-7cae6248dde4)
 
 
-## Pfsense site
+## Pfsense site 2
 
 ### interfaces
 
