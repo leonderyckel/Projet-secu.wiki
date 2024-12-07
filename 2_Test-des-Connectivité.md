@@ -70,4 +70,9 @@ comme prévu les patients ne peuvent pas accèder à cela.
 <img src="https://github.com/user-attachments/assets/4267122b-7d51-4a8a-abbe-d7fb355e6bb7" alt="description de l'image" width="500"> <br>
 <img src="https://github.com/user-attachments/assets/de0767f6-edfe-42a0-b026-e56668085f55" alt="description de l'image" width="500"> <br>
 
+## **File server :** 
+
+![image](https://github.com/user-attachments/assets/69405863-c0ec-4efb-b910-b1bf7d46d92d)
+
+On peut voie que le file server arrive bien à pinger le serveur de gestion administrative ce qui correspond à ce que nous avons configuré
 
