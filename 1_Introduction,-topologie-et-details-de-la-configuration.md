@@ -6,7 +6,8 @@ Dans cette documentation, nous allons décrire en détail la topologie réseau e
 
 
 
-<img src="https://github.com/user-attachments/assets/417b92bb-f11e-4aa1-a37e-fe9f7ecf17d9" alt="description de l'image" width="1000">
+
+<img src="https://github.com/user-attachments/assets/f0969ca5-024e-4447-bf2f-d59b7bb165bb" alt="description de l'image" width="1000">
 
 ### Topologie
 
