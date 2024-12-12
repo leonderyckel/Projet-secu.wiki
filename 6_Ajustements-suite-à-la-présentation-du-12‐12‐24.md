@@ -6,7 +6,7 @@
 
 Les ajouts mentionnés ci dessous sont purement fictifs et je pense qu'on aura pas le temps de réellement les implémenter dans notre réseau 
 
-## Se protéger contre : `ARP Cache Poisoning`## Se protéger contre : `ARP Cache Poisoning`
+## Se protéger contre : `ARP Cache Poisoning`
 **Solution : Dynamic ARP Inspection (DAI)**
 * Activer DHCP Snooping : nécessaire pour DAI car il fournit une base de données fiable des correspondances IP-MAC.
 ```
