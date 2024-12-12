@@ -8,8 +8,9 @@
 # Remaniement des rules firewall
 
 
-<img src="https://github.com/user-attachments/assets/adf10825-9178-4b96-baed-7560bf3780bb" alt="Image" width="1500" />
-<img src="https://github.com/user-attachments/assets/7efc78fd-9665-4bb1-8ef3-bdf00fe651e9" alt="Image" width="1500" />
+<img src="https://github.com/user-attachments/assets/80da4ed3-8326-4c98-8f0f-ae3369435cdf" alt="Image" width="1500" />
+
+
 
 
 # Ajout de mesures de sécurité dans les switchs du réseau 
