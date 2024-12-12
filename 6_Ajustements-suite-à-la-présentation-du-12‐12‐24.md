@@ -8,9 +8,8 @@
 # Remaniement des rules firewall
 
 
-<img src="https://github.com/user-attachments/assets/f8a0cbfe-413c-4dc6-b783-024b67358024" alt="Image" width="1500" />
+<img src="https://github.com/user-attachments/assets/c200266b-f4ee-4cef-9f2f-b77315bcf393" alt="Image" width="1500" />
 <img src="https://github.com/user-attachments/assets/86868f84-df75-42f3-a20b-3eb37b6aaae5" alt="Image" width="1500" />
-
 
 
 
