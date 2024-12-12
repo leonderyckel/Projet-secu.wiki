@@ -4,7 +4,7 @@
 
 # Ajout de mesures de sécurité dans les switchs du réseau 
 
-Les ajouts mentionnés ci dessous sont purement fictifs et je pense qu'on aura pas le temps de réellement les implémenter dans notre réseau 
+Les ajouts mentionnés ci dessous sont purement fictifs et je pense pas qu'on aura le temps de réellement les implémenter dans notre réseau 
 
 ## Se protéger contre : `ARP Cache Poisoning`
 **Solution : Dynamic ARP Inspection (DAI)**
