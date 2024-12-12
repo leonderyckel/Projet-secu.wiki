@@ -6,8 +6,6 @@
 
 
 
-<img src="https://github.com/user-attachments/assets/02c6080b-9e8e-4956-94c3-a17e2c93ff0b" alt="Image" width="1500" />
-
 # Ajout de mesures de sécurité dans les switchs du réseau 
 
 Les ajouts mentionnés ci dessous sont purement fictifs et je pense pas qu'on aura le temps de réellement les implémenter dans notre réseau 
