@@ -113,10 +113,20 @@ spanning-tree guard root
 * Configurer les ports en mode access : Empêche la négociation de trunks.
 
 ```
+interface GigabitEthernet0/2
+switchport mode access
+switchport nonegotiate
 ```
 
 * Configurer les trunks explicitement : Limiter les VLANs autorisés.
 
 ```
+interface GigabitEthernet0/1
+switchport trunk allowed vlan 10,20,30
+```
 
 * Configurer un VLAN natif non utilisé : Évite les attaques sur le VLAN natif.
+
+```
+switchport trunk native vlan 999
+```
