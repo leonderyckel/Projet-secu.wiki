@@ -5,6 +5,11 @@
 <img src="https://github.com/user-attachments/assets/8ca03c57-c93d-4497-93d2-5bda74932a91" alt="Image" width="1500" />
 
 
+# Remaniement des rules firewall
+
+
+<img src="https://github.com/user-attachments/assets/adf10825-9178-4b96-baed-7560bf3780bb" alt="Image" width="1500" />
+
 
 # Ajout de mesures de sécurité dans les switchs du réseau 
 
