@@ -27,35 +27,96 @@ ip arp inspection trust
 show ip arp inspection
 ```
 ## Se protéger contre : `DHCP Flooding`
-## Se protéger contre : `DHCP Snooping et Dynamic ARP Inspection (DAI)`
-## Se protéger contre : `MAC Address Flooding`
-## Se protéger contre : `CDP Flooding`
-## Se protéger contre : `STP Exploit`
-## Se protéger contre : `DTP Exploit`
-**Solution : Dynamic ARP Inspection (DAI)**
-* Activer DHCP Snooping : nécessaire pour DAI car il fournit une base de données fiable des correspondances IP-MAC.
+**Solution : DHCP Snooping**
+* Activer DHCP Snooping : Restreint les réponses DHCP uniquement aux ports de confiance
 ```
 ip dhcp snooping
 ip dhcp snooping vlan 10,20,30
 ```
-* Activer DAI : Bloque les paquets ARP non conformes ou malveillants.
-```
-ip arp inspection vlan 10,20,30
-```
-* Configurer les ports fiables : Les ports menant aux appareils de confiance doivent être configurés en mode trust.
+* Configurer les ports de confiance : Les ports menant au serveur DHCP sont configurés en mode trust
 ```
 interface GigabitEthernet0/1
-ip arp inspection trust
+ip dhcp snooping trust
 ```
-* Surveiller l’activité ARP : Vérifiez les paquets bloqués et les anomalies.
+* Limiter le taux des requêtes DHCP sur les ports clients : Évite les attaques d'inondation.
 ```
-show ip arp inspection
+interface GigabitEthernet0/2
+ip dhcp snooping limit rate 10
 ```
-## Se protéger contre : `DHCP Flooding`
-
-
-## Se protéger contre : `DHCP Snooping et Dynamic ARP Inspection (DAI)`
+* Vérifier la configuration : Consulter les bindings DHCP autorisés.
+```
+show ip dhcp snooping binding
+```
 ## Se protéger contre : `MAC Address Flooding`
-## Se protéger contre : `CDP Flooding`
-## Se protéger contre : `STP Exploit`
+**Solution : Port Security**
+
+* Configurer Port Security : Limiter le nombre d’adresses MAC par port.
+
+```
+interface GigabitEthernet0/1
+switchport mode access
+switchport port-security
+switchport port-security maximum 1
+switchport port-security violation shutdown
+```
+
+* Sticky MAC Address : Apprend dynamiquement les adresses MAC autorisées et les sauvegarde.
+
+```
+switchport port-security mac-address sticky
+```
+
+* Surveiller l’état de Port Security : Consulter les violations.
+
+```
+show port-security
+```
+
+## Se protéger contre : `CDP Flooding` 
+
+**Solution :  Désactiver CDP**
+
+* Désactiver CDP globalement :
+
+```
+no cdp run
+```
+
+* Désactiver CDP par port :
+
+```
+interface GigabitEthernet0/1
+no cdp enable
+```
+
+## Se protéger contre : `STP Exploit` 
+**Solution : STP Guard**
+
+* Activer BPDU Guard : Désactive les ports recevant des BPDUs non prévus.
+
+```
+spanning-tree portfast bpduguard default
+```
+
+* Activer Root Guard : Empêche un switch malveillant de devenir racine STP.
+
+```
+interface GigabitEthernet0/1
+spanning-tree guard root
+```
+
 ## Se protéger contre : `DTP Exploit`
+
+**Solution : Désactiver DTP**
+
+
+* Configurer les ports en mode access : Empêche la négociation de trunks.
+
+```
+```
+
+* Configurer les trunks explicitement : Limiter les VLANs autorisés.
+
+```
+
+* Configurer un VLAN natif non utilisé : Évite les attaques sur le VLAN natif.
